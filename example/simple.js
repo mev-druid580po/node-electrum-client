@@ -15,4 +15,4 @@ const main = async () => {
     }
     await ecl.close()
 }
-main()
+main().catch(console.log)
